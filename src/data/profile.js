@@ -1,0 +1,243 @@
+// ─────────────────────────────────────────────────────────────
+// Todo el contenido del portfolio vive en este archivo.
+// Para actualizar el sitio, editá estos datos: los componentes
+// solo se encargan de mostrarlos.
+//
+// BORRADOR = texto propuesto a partir de tu stack y tus repos.
+// Revisalo y ajustalo a lo que realmente hiciste.
+// ─────────────────────────────────────────────────────────────
+
+export const profile = {
+  name: 'Benjamín Chaín',
+  shortName: 'Benja',
+  role: 'Desarrollador de software',
+  location: 'Montevideo, Uruguay',
+  // Cada elemento es una línea del título principal.
+  headline: ['Aprendo conversando con la IA.', 'Decido y verifico yo.'],
+  intro:
+    'Hace dos años y medio que desarrollo sistemas de monitoreo de fraude en una corporación, con Java y Spring Boot, Node.js, React y Python. En paralelo soy estudiante avanzado de Ingeniería en Informática, en tercer año, y construyo proyectos para gente real. La IA atraviesa todo eso: es la herramienta con la que más rápido aprendo.',
+  links: {
+    github: 'https://github.com/Benjamin-Chain',
+    linkedin: '', // ej.: 'https://www.linkedin.com/in/tu-usuario'
+    email: '', // ej.: 'tu.nombre@gmail.com' (mejor uno personal que el corporativo)
+  },
+  updated: 'noviembre de 2026',
+}
+
+// Ciclo de aprendizaje: es una secuencia real, por eso el orden importa.
+export const method = [
+  {
+    id: 'preguntar',
+    title: 'Preguntar',
+    text: 'Antes de escribir código, converso el problema con la IA: pido explicaciones, comparo enfoques y le pido que me pregunte lo que no estoy considerando.',
+    evidence: 'En TiempoTruco, pasar de «quiero armar mi horario» a «generar combinaciones y descartar las que se superponen».',
+  },
+  {
+    id: 'prototipar',
+    title: 'Prototipar',
+    text: 'Construyo la versión más chica que funcione y la mejoro por iteraciones. La IA me ahorra el código repetitivo; la estructura la decido yo.',
+    evidence: 'El registro de pases de verano pasó de un formulario con localStorage a importar Excel y, ahora, a una API con PostgreSQL.',
+  },
+  {
+    id: 'verificar',
+    title: 'Verificar',
+    text: 'No subo código que no entiendo. Lo leo, lo pruebo, busco casos borde y contrasto con la documentación oficial.',
+    evidence: 'En Inscripulso, cada migración de la base corre después de un backup, con scripts propios para probar conexión y credenciales.',
+  },
+  {
+    id: 'documentar',
+    title: 'Documentar',
+    text: 'Cierro cada vuelta dejando todo por escrito: planes, arquitectura y READMEs que sirven tanto a personas como a agentes de IA.',
+    evidence: 'El PLAN.md versionado del registro de pases y el ARCHITECTURE.md de Mirai.',
+  },
+]
+
+export const experience = [
+  {
+    id: 'trabajo',
+    title: 'Desarrollador de software',
+    subtitle: 'En una corporación',
+    period: 'Desde 2024', // BORRADOR: poné el mes y año exactos
+    duration: 'Dos años y medio',
+    area: 'Monitoreo y predicción de fraude interno',
+    // Los puntos se agrupan por tema; cada grupo se muestra con su subtítulo.
+    groups: [
+      {
+        title: 'Detección de fraude',
+        points: [
+          'Monitoreo estadístico de fraude interno basado en modelos de machine learning.',
+          'Distintos tipos de análisis combinatorios: algunos con estadística fija y otros con otras técnicas estadísticas, como la distribución normal.',
+          'Agrupamiento de alertas.',
+          'Predicción de fraude basada en agentes de IA, en conjunto con un equipo de analistas de fraude.',
+        ],
+      },
+      {
+        title: 'Aplicaciones y datos',
+        points: [
+          'Aplicaciones de notificación a través de JSM (ex OpsGenie), correo y Slack.',
+          'Backoffice conectado con todo lo anterior para gestionar y monitorear los monitores.',
+          'Concurrencia y transaccionalidad en aplicaciones y estructuras de datos.',
+          'Almacenamiento interno de entidades con bases de datos SQL y NoSQL.',
+          'BigQuery para vistas y datos usados en el monitoreo, con experiencia en servicios de Google Cloud.',
+        ],
+      },
+      {
+        title: 'Herramientas',
+        points: [
+          'DevOps con Jenkins y Docker, y análisis de métricas internas con Grafana, Datadog y New Relic.',
+          'Control de versiones con Git y GitHub, y gestión de tareas con Jira.',
+          'Manejo del lab con Python.',
+        ],
+      },
+    ],
+    tags: ['Java', 'Spring Boot', 'ORMs', 'SQL', 'NoSQL', 'BigQuery', 'Node.js', 'React', 'Python', 'Machine learning', 'Agentes de IA', 'Jenkins', 'Docker', 'Grafana', 'Datadog', 'New Relic', 'Git', 'GitHub', 'Jira', 'JSM', 'Slack'],
+    note: 'Acá la IA no es solo una herramienta para aprender: también es parte del producto. La predicción de fraude combina agentes de IA con un equipo de analistas.',
+  },
+  {
+    id: 'ude',
+    title: 'Universidad de la Empresa (UDE)',
+    subtitle: 'Ingeniería en Informática, estudiante avanzado',
+    period: 'Tercer año',
+    duration: '',
+    points: [
+      'Programación, análisis de algoritmos, ingeniería de software y matemática aplicada.',
+      'Obligatorio de Programación 4: arquitectura MVC, DAOs, Factory Method y otros patrones de diseño.',
+      'Concurrencia y transaccionalidad en aplicaciones y estructuras de datos.',
+      'Varios proyectos de este portfolio nacieron de problemas de la propia facultad.',
+    ],
+    tags: ['MVC', 'DAO', 'Factory Method', 'Concurrencia', 'Transacciones', 'C++'],
+    note: 'La facultad da la teoría; los proyectos la ponen a prueba. TiempoTruco es análisis combinatorio aplicado a un problema real de los estudiantes.',
+  },
+]
+
+// Proyectos destacados. `ai` = la nota que aparece en el margen (BORRADOR: contá cómo te ayudó de verdad).
+export const projects = [
+  {
+    id: 'inscripulso',
+    name: 'Inscripulso',
+    kind: 'Cliente real',
+    context: 'Centros Educativos Impulso',
+    year: '',
+    sketch: 'form',
+    repo: { url: 'https://github.com/Benjamin-Chain/Inscripciones', public: false },
+    problem:
+      'Sistema web para que los Centros Educativos Impulso gestionen las inscripciones de sus estudiantes: formulario público con validación en tiempo real, panel administrativo y exportación de datos.',
+    learned:
+      'Cambiar el esquema de una base que ya está en producción sin perder datos: migraciones versionadas y un backup antes de cada una.',
+    how: [
+      'Roles de usuario (administración y funcionarios) con autenticación por token.',
+      'Consulta de inscripciones por cédula; exportación individual a PDF y masiva a Excel o ZIP.',
+      'Framework propio de migraciones para MongoDB, con plantilla, scripts interactivos y guía de backup.',
+      'Un único servicio: el backend en Express sirve el frontend compilado y se despliega en DigitalOcean App Platform.',
+    ],
+    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'DigitalOcean'],
+    ai: 'Me apoyé en la IA para diseñar el flujo de migraciones y escribir la guía de despliegue. Las pruebas contra la base real y las decisiones sobre los datos fueron mías.',
+  },
+  {
+    id: 'mirai',
+    name: 'Mirai',
+    kind: 'Proyecto personal',
+    context: 'Asistente de voz para PC',
+    year: '',
+    sketch: 'wave',
+    repo: { url: 'https://github.com/Benjamin-Chain/Mirai', public: false },
+    problem:
+      'Un asistente de voz que funciona sin conexión: le decís «Mirai, abrí Chrome» o «Mirai, cerrá Spotify» y abre o cierra aplicaciones de la computadora.',
+    learned:
+      'Diseñar un pipeline desacoplado: audio, voz a texto, palabra de activación, intención, acción y respuesta hablada son módulos que se cambian por separado.',
+    how: [
+      'Reconocimiento de voz offline y en streaming con Vosk; respuesta hablada con edge-tts.',
+      'Intenciones definidas por reglas en YAML: sumar una aplicación es editar configuración, no código.',
+      'Arquitectura de plugins preparada para comandos propios de cada aplicación.',
+      'Scripts de instalación para Windows (winget) y Linux o macOS, más un panel web en React.',
+    ],
+    tags: ['Python', 'Vosk', 'edge-tts', 'YAML', 'React'],
+    ai: 'Arranqué sin saber nada de reconocimiento de voz. La IA me sirvió de tutor para entender STT offline y para mantener ARCHITECTURE.md al día mientras el proyecto crecía.',
+  },
+  {
+    id: 'tiempotruco',
+    name: 'TiempoTruco',
+    kind: 'Facultad',
+    context: 'Estudiantes de Ingeniería en Informática, UDE',
+    year: '2025',
+    sketch: 'calendar',
+    repo: { url: 'https://github.com/Benjamin-Chain/TempoTruco', public: true },
+    problem:
+      'Si cursás materias de distintos años en el mismo semestre, los horarios chocan. TiempoTruco genera todas las combinaciones posibles sin superposiciones y las muestra en una grilla semanal.',
+    learned:
+      'Llevar un problema combinatorio a código: generar combinaciones y descartar las que se superponen comparando días y franjas horarias.',
+    how: [
+      'Selección de materias por año y semestre, con validación de que sean del mismo semestre.',
+      'Detección automática de conflictos y vista semanal de cada combinación válida.',
+      'Sin base de datos: el calendario académico 2025 vive en un archivo de datos estático.',
+      'Despliegue automático a GitHub Pages con GitHub Actions.',
+    ],
+    tags: ['React', 'React Router', 'CSS Modules', 'GitHub Actions'],
+    ai: 'Usé la IA para discutir cómo generar las combinaciones sin explotar en cantidad. Qué cuenta como choque lo definí yo, con los horarios reales de la facultad.',
+  },
+  {
+    id: 'verano',
+    name: 'Pases de verano',
+    kind: 'Cliente real',
+    context: 'IMPULSO',
+    year: '2025',
+    sketch: 'ticket',
+    repo: { url: 'https://github.com/Benjamin-Chain/Verano', public: false },
+    problem:
+      'Registro de pases de verano, numerados del 1 al 550, y de pedidos de remeras por talle y color, usando Excel como base de datos compartida con el equipo.',
+    learned:
+      'Planificar por versiones con un PLAN.md vivo: primero lo mínimo útil, después importación de Excel y pases extraviados, y ahora la migración a una API.',
+    how: [
+      'Validación de número de pase único dentro del rango 1 a 550.',
+      'Importación y exportación a Excel con estilos: los pases extraviados salen marcados en rojo.',
+      'Código modularizado en componentes y utilidades de almacenamiento, Excel y alertas.',
+      'Próxima versión: API en Node y Express con PostgreSQL gestionado en DigitalOcean.',
+    ],
+    tags: ['React', 'Vite', 'ExcelJS', 'SweetAlert2', 'Node.js', 'PostgreSQL'],
+    ai: 'El PLAN.md está pensado para trabajar con un agente de IA: tareas chicas, verificables y tachadas a medida que se completan.',
+  },
+]
+
+export const archive = [
+  {
+    id: 'poker',
+    name: 'Torneo de póker',
+    detail:
+      'Sistema de consola en C++ para gestionar un torneo nacional: jugadores, partidas y estadísticas, con estructuras de datos y memoria dinámica propias. Hecho con Lucas Volpe para la facultad.',
+    tags: ['C++'],
+  },
+  {
+    id: 'lrmotors',
+    name: 'LR Motors',
+    detail: 'Proyecto en Java de 2022.', // BORRADOR: contá de qué se trataba
+    tags: ['Java'],
+  },
+  {
+    id: 'gitcommit',
+    name: 'Git Commit 2023',
+    detail: 'Repositorio sobre inteligencia artificial y el futuro de la programación. Mi interés por aprender con IA arranca acá.',
+    tags: ['JavaScript', 'IA'],
+  },
+]
+
+// Stack con evidencia: cada tecnología dice dónde la usaste.
+export const stack = [
+  { tech: 'Java y Spring Boot', where: 'Trabajo, en el día a día. LR Motors (2022).' },
+  { tech: 'ORMs', where: 'Trabajo, con Spring Boot. Mongoose como ODM en Inscripulso.' },
+  { tech: 'Node.js y Express', where: 'Trabajo. Backend de Inscripulso.' },
+  { tech: 'React', where: 'Trabajo. Inscripulso, TiempoTruco, Pases de verano y el panel web de Mirai.' },
+  { tech: 'Python', where: 'Trabajo, en el manejo del lab. Mirai: Vosk, edge-tts y configuración en YAML.' },
+  { tech: 'Machine learning y estadística', where: 'Trabajo: monitoreo estadístico de fraude con modelos de ML, análisis combinatorios con estadística fija y con otros enfoques estadísticos, como la distribución normal, y agrupamiento de alertas.' },
+  { tech: 'Alertas y notificaciones', where: 'Trabajo: JSM (ex OpsGenie), correo y Slack, conectados a un backoffice de monitores.' },
+  { tech: 'SQL y NoSQL', where: 'Trabajo: almacenamiento interno de entidades. MongoDB Atlas en Inscripulso, con migraciones propias.' },
+  { tech: 'BigQuery y Google Cloud', where: 'Trabajo: vistas y datos usados en el monitoreo.' },
+  { tech: 'Concurrencia y transacciones', where: 'Trabajo y facultad: aplicaciones y estructuras de datos concurrentes y transaccionales.' },
+  { tech: 'Patrones de diseño', where: 'Facultad: MVC, DAOs y Factory Method, entre otros, en el obligatorio de Programación 4.' },
+  { tech: 'C++', where: 'Torneo de póker, en la facultad.' },
+  { tech: 'DevOps y observabilidad', where: 'Trabajo: Jenkins, Docker, Grafana, Datadog y New Relic. Proyectos: GitHub Actions, GitHub Pages y DigitalOcean App Platform.' },
+  { tech: 'Git, GitHub y Jira', where: 'Trabajo y proyectos: control de versiones con Git y GitHub. Trabajo: gestión de tareas con Jira.' },
+  { tech: 'IA', where: 'Trabajo: predicción de fraude con agentes de IA. En todo lo demás, asistentes de IA como pair programmer y documentación pensada para agentes.' },
+]
+
+export const learningNow =
+  'PostgreSQL gestionado en DigitalOcean, para la próxima versión del registro de pases de verano.'
