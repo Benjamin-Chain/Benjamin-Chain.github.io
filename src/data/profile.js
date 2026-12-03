@@ -216,8 +216,8 @@ export const archive = [
     id: 'lrmotors',
     name: 'LR Motors',
     detail:
-      'App de escritorio en Java Swing con MySQL para una automotora real: registro de clientes y gestión de autos. Mi primer proyecto grande, en 2.º de bachillerato (2022), con 16 años. El código público se llama Automotora X.',
-    tags: ['Java', 'MySQL'],
+      'App de escritorio en Java Swing con MySQL para una automotora real: registro de clientes y gestión de autos. Mi primer proyecto grande, en 2.º de bachillerato (2022), con 16 años. En 2026 lo rehíce como API REST con Spring Boot, JPA/Hibernate y pruebas contra MySQL. El código público se llama Automotora X.',
+    tags: ['Java', 'MySQL', 'Spring Boot'],
     repo: 'https://github.com/Benjamin-Chain/automotora-x-java',
   },
   {
@@ -230,7 +230,7 @@ export const archive = [
 
 // Stack con evidencia: cada tecnología dice dónde la usaste.
 export const stack = [
-  { tech: 'Java y Spring Boot', where: 'Trabajo, en el día a día. LR Motors, en Java Swing con JDBC (2022).' },
+  { tech: 'Java y Spring Boot', where: 'Trabajo, en el día a día. LR Motors: en Java Swing con JDBC (2022) y su versión 2 con Spring Boot y JPA/Hibernate (2026).' },
   { tech: 'ORMs', where: 'Trabajo, con Spring Boot. Mongoose como ODM en Inscripulso.' },
   { tech: 'Node.js y Express', where: 'Trabajo. Backend de Inscripulso.' },
   { tech: 'React', where: 'Trabajo. Inscripulso, TiempoTruco, Pases de verano y el panel web de Mirai.' },
