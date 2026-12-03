@@ -338,6 +338,18 @@ a.repo { color: var(--accent); font-weight: 500; }
 .foot { padding-block: 28px 48px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--graphite); }
 
 /* ── Pantallas medianas y chicas ────────────────────────── */
+/* Encabezado en pantallas medianas: que el menú entre entero, sin cortar "Contacto". */
+@media (max-width: 1320px) {
+  .mode-label { display: none; }
+  .nav { gap: 18px; }
+}
+@media (max-width: 1180px) and (min-width: 901px) {
+  .top { grid-template-columns: auto minmax(0, 1fr) auto; }
+}
+@media (max-width: 1060px) and (min-width: 901px) {
+  .top { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }
+  .nav { grid-column: 1 / -1; grid-row: 2; }
+}
 @media (max-width: 1080px) {
   :root { --margin-w: 190px; --gap: 36px; }
   .loop { grid-template-columns: minmax(0, 1fr); gap: 28px; }
