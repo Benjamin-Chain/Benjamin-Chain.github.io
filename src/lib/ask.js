@@ -39,7 +39,7 @@ const intents = [
     weight: 2,
     keys: ['backend', 'back end', 'api', 'base de datos', 'mongo', 'servidor', 'express', 'node', 'inscrip', 'migracion'],
     answer: () =>
-      'El ejemplo más completo es Inscripulso, un sistema de inscripciones para los Centros Educativos Impulso: React en el frontend; Node.js, Express y MongoDB Atlas en el backend; roles de usuario, exportación a PDF y Excel, migraciones versionadas y despliegue en DigitalOcean. En el trabajo, su backend es Java con Spring Boot.',
+      'El ejemplo más completo es Inscripulso, un sistema de inscripciones para los Centros Educativos Impulso: React en el frontend; Node.js, Express y MongoDB Atlas en el backend; roles de usuario, exportación a PDF y Excel, migraciones versionadas y despliegue en DigitalOcean. En el trabajo, su backend es Java con Spring Boot. Inscripulso tiene una demo en vivo con datos ficticios.',
     actions: [{ label: 'Ver proyectos con Node.js', href: '#proyectos', filter: 'Node.js' }],
   },
   {
@@ -90,6 +90,14 @@ const intents = [
     actions: [{ label: 'Ir a contacto', href: '#contacto' }],
   },
   {
+    id: 'demos',
+    weight: 2,
+    keys: ['demo', 'probar', 'en vivo', 'codigo', 'repositorio', 'repo'],
+    answer: () =>
+      'Hay demos en vivo de Inscripulso, Pases de verano y TiempoTruco, con datos ficticios, y el código de esos proyectos, del torneo de póker y de Automotora X está público en GitHub. Los enlaces están en cada proyecto.',
+    actions: [{ label: 'Ver proyectos', href: '#proyectos' }],
+  },
+  {
     id: 'patrones',
     weight: 2,
     keys: ['patron', 'mvc', 'dao', 'factory', 'diseno', 'concurren', 'transacc', 'hilo', 'thread'],
@@ -118,7 +126,7 @@ const intents = [
     weight: 1,
     keys: ['proyecto', 'portfolio', 'mostrame', 'hizo', 'hecho', 'trabajos', 'ejemplo'],
     answer: () =>
-      'Tiene proyectos para clientes reales (Inscripulso y el registro de pases de verano de IMPULSO), uno personal (Mirai, un asistente de voz) y varios de la facultad, como TiempoTruco y un torneo de póker en C++.',
+      'Tiene proyectos para clientes reales (Inscripulso y el registro de pases de verano de IMPULSO), uno personal (Mirai, un asistente de voz) y varios de la facultad, como TiempoTruco y un torneo de póker en C++. Inscripulso, Pases de verano y TiempoTruco tienen demo en vivo, y el código está en GitHub.',
     actions: [{ label: 'Ver proyectos', href: '#proyectos' }],
   },
   {

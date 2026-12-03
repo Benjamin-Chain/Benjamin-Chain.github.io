@@ -119,7 +119,9 @@ export const projects = [
     context: 'Centros Educativos Impulso',
     year: '',
     sketch: 'form',
-    repo: { url: 'https://github.com/Benjamin-Chain/Inscripciones', public: false },
+    // Versión pública con datos ficticios; el original es privado.
+    repo: { url: 'https://github.com/Benjamin-Chain/inscripulso-demo', public: true },
+    demo: 'https://benjamin-chain.github.io/inscripulso-demo/',
     problem:
       'Sistema web para que los Centros Educativos Impulso gestionen las inscripciones de sus estudiantes: formulario público con validación en tiempo real, panel administrativo y exportación de datos.',
     learned:
@@ -162,6 +164,7 @@ export const projects = [
     year: '2025',
     sketch: 'calendar',
     repo: { url: 'https://github.com/Benjamin-Chain/TempoTruco', public: true },
+    demo: 'https://benjamin-chain.github.io/TempoTruco/',
     problem:
       'Si cursás materias de distintos años en el mismo semestre, los horarios chocan. TiempoTruco genera todas las combinaciones posibles sin superposiciones y las muestra en una grilla semanal.',
     learned:
@@ -182,7 +185,9 @@ export const projects = [
     context: 'IMPULSO',
     year: '2025',
     sketch: 'ticket',
-    repo: { url: 'https://github.com/Benjamin-Chain/Verano', public: false },
+    // Versión pública con datos ficticios; el original es privado.
+    repo: { url: 'https://github.com/Benjamin-Chain/pases-verano-demo', public: true },
+    demo: 'https://benjamin-chain.github.io/pases-verano-demo/',
     problem:
       'Registro de pases de verano, numerados del 1 al 550, y de pedidos de remeras por talle y color, usando Excel como base de datos compartida con el equipo.',
     learned:
@@ -205,12 +210,15 @@ export const archive = [
     detail:
       'Sistema de consola en C++ para gestionar un torneo nacional: jugadores, partidas y estadísticas, con estructuras de datos y memoria dinámica propias. Hecho con Lucas Volpe para la facultad.',
     tags: ['C++'],
+    repo: 'https://github.com/Benjamin-Chain/torneo-poker-cpp',
   },
   {
-    id: 'lrmotors',
-    name: 'LR Motors',
-    detail: 'Proyecto en Java de 2022.', // BORRADOR: contá de qué se trataba
-    tags: ['Java'],
+    id: 'automotora',
+    name: 'Automotora X',
+    detail:
+      'App de escritorio en Java Swing con MySQL para una automotora real (nombre anonimizado): registro de clientes y gestión de autos. Mi primer proyecto grande, en 2.º de bachillerato (2022), con 16 años.',
+    tags: ['Java', 'MySQL'],
+    repo: 'https://github.com/Benjamin-Chain/automotora-x-java',
   },
   {
     id: 'gitcommit',
@@ -222,7 +230,7 @@ export const archive = [
 
 // Stack con evidencia: cada tecnología dice dónde la usaste.
 export const stack = [
-  { tech: 'Java y Spring Boot', where: 'Trabajo, en el día a día. LR Motors (2022).' },
+  { tech: 'Java y Spring Boot', where: 'Trabajo, en el día a día. Automotora X, en Java Swing con JDBC (2022).' },
   { tech: 'ORMs', where: 'Trabajo, con Spring Boot. Mongoose como ODM en Inscripulso.' },
   { tech: 'Node.js y Express', where: 'Trabajo. Backend de Inscripulso.' },
   { tech: 'React', where: 'Trabajo. Inscripulso, TiempoTruco, Pases de verano y el panel web de Mirai.' },

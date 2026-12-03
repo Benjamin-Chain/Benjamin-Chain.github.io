@@ -7,15 +7,20 @@ export const FILTERS = ['Todos', 'React', 'Node.js', 'Python', 'MongoDB', 'Java'
 
 const matches = (tags, filter) => filter === 'Todos' || tags.includes(filter)
 
-function RepoLink({ repo }) {
-  if (repo.public) {
-    return (
+function RepoLink({ repo, demo }) {
+  if (!repo.public) return <span className="repo is-private">Repositorio privado, demo a pedido</span>
+  return (
+    <span className="repo-links">
+      {demo && (
+        <a className="repo" href={demo} target="_blank" rel="noreferrer">
+          Probar la demo
+        </a>
+      )}
       <a className="repo" href={repo.url} target="_blank" rel="noreferrer">
-        Ver el código en GitHub
+        Ver el código
       </a>
-    )
-  }
-  return <span className="repo is-private">Repositorio privado, demo a pedido</span>
+    </span>
+  )
 }
 
 function Project({ p, detail }) {
@@ -51,7 +56,7 @@ function Project({ p, detail }) {
               <li key={t}>{t}</li>
             ))}
           </ul>
-          <RepoLink repo={p.repo} />
+          <RepoLink repo={p.repo} demo={p.demo} />
         </div>
       </article>
     </Row>
@@ -107,7 +112,14 @@ export default function Projects({ filter, onFilter }) {
                 <dt>
                   {a.name} <span className="archive-tags">{a.tags.join(', ')}</span>
                 </dt>
-                <dd>{a.detail}</dd>
+                <dd>
+                  {a.detail}{' '}
+                  {a.repo && (
+                    <a href={a.repo} target="_blank" rel="noreferrer">
+                      Ver el código
+                    </a>
+                  )}
+                </dd>
               </div>
             ))}
           </dl>
