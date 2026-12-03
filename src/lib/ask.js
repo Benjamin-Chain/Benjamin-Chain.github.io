@@ -94,7 +94,7 @@ const intents = [
     weight: 2,
     keys: ['demo', 'probar', 'en vivo', 'codigo', 'repositorio', 'repo'],
     answer: () =>
-      'Hay demos en vivo de Inscripulso, Pases de verano y TiempoTruco, con datos ficticios, y el código de esos proyectos, del torneo de póker y de Automotora X está público en GitHub. Los enlaces están en cada proyecto.',
+      'Hay demos en vivo de Inscripulso, Pases de verano y TiempoTruco, con datos ficticios, y el código de esos proyectos, del torneo de póker y de LR Motors está público en GitHub. Los enlaces están en cada proyecto.',
     actions: [{ label: 'Ver proyectos', href: '#proyectos' }],
   },
   {
