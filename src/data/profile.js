@@ -1,3 +1,32 @@
+import {
+  siDatadog,
+  siDigitalocean,
+  siDocker,
+  siExpress,
+  siGit,
+  siGithub,
+  siGithubactions,
+  siGooglebigquery,
+  siGooglecloud,
+  siGrafana,
+  siHibernate,
+  siJavascript,
+  siJenkins,
+  siJira,
+  siMongodb,
+  siMongoose,
+  siMysql,
+  siNewrelic,
+  siNodedotjs,
+  siOpenjdk,
+  siOpsgenie,
+  siPython,
+  siReact,
+  siSpringboot,
+  siVite,
+  siCplusplus,
+} from 'simple-icons'
+
 // ─────────────────────────────────────────────────────────────
 // Todo el contenido del portfolio vive en este archivo.
 // Para actualizar el sitio, editá estos datos: los componentes
@@ -21,7 +50,7 @@ export const profile = {
     linkedin: '', // ej.: 'https://www.linkedin.com/in/tu-usuario'
     email: 'benjaminchain2@gmail.com',
   },
-  updated: 'noviembre de 2026',
+  updated: 'diciembre de 2026',
 }
 
 // Ciclo de aprendizaje: es una secuencia real, por eso el orden importa.
@@ -229,22 +258,91 @@ export const archive = [
 ]
 
 // Stack con evidencia: cada tecnología dice dónde la usaste.
-export const stack = [
-  { tech: 'Java y Spring Boot', where: 'Trabajo, en el día a día. LR Motors: en Java Swing con JDBC (2022) y su versión 2 con Spring Boot y JPA/Hibernate (2026).' },
-  { tech: 'ORMs', where: 'Trabajo, con Spring Boot. Mongoose como ODM en Inscripulso.' },
-  { tech: 'Node.js y Express', where: 'Trabajo. Backend de Inscripulso.' },
-  { tech: 'React', where: 'Trabajo. Inscripulso, TiempoTruco, Pases de verano y el panel web de Mirai.' },
-  { tech: 'Python', where: 'Trabajo, en el manejo del lab. Mirai: Vosk, edge-tts y configuración en YAML.' },
-  { tech: 'Machine learning y estadística', where: 'Trabajo: monitoreo estadístico de fraude con modelos de ML, análisis combinatorios con estadística fija y con otros enfoques estadísticos, como la distribución normal, y agrupamiento de alertas.' },
-  { tech: 'Alertas y notificaciones', where: 'Trabajo: JSM (ex OpsGenie), correo y Slack, conectados a un backoffice de monitores.' },
-  { tech: 'SQL y NoSQL', where: 'Trabajo: almacenamiento interno de entidades. MongoDB Atlas en Inscripulso, con migraciones propias.' },
-  { tech: 'BigQuery y Google Cloud', where: 'Trabajo: vistas y datos usados en el monitoreo.' },
-  { tech: 'Concurrencia y transacciones', where: 'Trabajo y facultad: aplicaciones y estructuras de datos concurrentes y transaccionales.' },
-  { tech: 'Patrones de diseño', where: 'Facultad: MVC, DAOs y Factory Method, entre otros, en el obligatorio de Programación 4.' },
-  { tech: 'C++', where: 'Torneo de póker, en la facultad.' },
-  { tech: 'DevOps y observabilidad', where: 'Trabajo: Jenkins, Docker, Grafana, Datadog y New Relic. Proyectos: GitHub Actions, GitHub Pages y DigitalOcean App Platform.' },
-  { tech: 'Git, GitHub y Jira', where: 'Trabajo y proyectos: control de versiones con Git y GitHub. Trabajo: gestión de tareas con Jira.' },
-  { tech: 'IA', where: 'Trabajo: predicción de fraude con agentes de IA. En todo lo demás, asistentes de IA como pair programmer y documentación pensada para agentes.' },
+// Herramientas con ícono (Simple Icons, CC0). `aliases` son otros nombres con los que se las busca:
+// no se muestran, van a los datos estructurados de la página para buscadores.
+export const stackGroups = [
+  {
+    id: 'lenguajes',
+    title: 'Lenguajes',
+    items: [
+      { name: 'Java', icon: siOpenjdk, aliases: ['Java SE', 'OpenJDK', 'JDK'] },
+      { name: 'JavaScript', icon: siJavascript, aliases: ['JS', 'ECMAScript'] },
+      { name: 'Python', icon: siPython, aliases: ['Python 3'] },
+      { name: 'C++', icon: siCplusplus, aliases: ['CPP', 'C plus plus'] },
+    ],
+    evidence:
+      'Java con Spring Boot en el trabajo, en el día a día. JavaScript en Node.js y React. Python en el lab del trabajo y en Mirai. C++ en el torneo de póker de la facultad.',
+  },
+  {
+    id: 'backend',
+    title: 'Backend',
+    items: [
+      { name: 'Spring Boot', icon: siSpringboot, aliases: ['Spring', 'SpringBoot', 'Spring Framework'] },
+      { name: 'Hibernate', icon: siHibernate, aliases: ['JPA', 'Hibernate ORM', 'ORM'] },
+      { name: 'Node.js', icon: siNodedotjs, aliases: ['NodeJS', 'Node'] },
+      { name: 'Express', icon: siExpress, aliases: ['Express.js', 'ExpressJS'] },
+      { name: 'Mongoose', icon: siMongoose, aliases: ['ODM'] },
+    ],
+    evidence:
+      'Trabajo: Spring Boot y ORMs. Inscripulso: Node.js, Express y Mongoose. LR Motors v2: Spring Boot con JPA/Hibernate.',
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend',
+    items: [
+      { name: 'React', icon: siReact, aliases: ['React.js', 'ReactJS'] },
+      { name: 'Vite', icon: siVite, aliases: ['Vite.js', 'ViteJS'] },
+    ],
+    evidence:
+      'React en el trabajo, en Inscripulso, TiempoTruco, Pases de verano y el panel web de Mirai. Vite en Pases de verano y en este portfolio.',
+  },
+  {
+    id: 'datos',
+    title: 'Datos',
+    items: [
+      { name: 'MySQL', icon: siMysql, aliases: ['SQL'] },
+      { name: 'MongoDB', icon: siMongodb, aliases: ['MongoDB Atlas', 'Mongo', 'NoSQL'] },
+      { name: 'BigQuery', icon: siGooglebigquery, aliases: ['Google BigQuery'] },
+      { name: 'Google Cloud', icon: siGooglecloud, aliases: ['GCP', 'Google Cloud Platform'] },
+    ],
+    evidence:
+      'Trabajo: SQL y NoSQL para el almacenamiento interno de entidades, y BigQuery para vistas y datos del monitoreo. MongoDB Atlas en Inscripulso y MySQL en LR Motors.',
+  },
+  {
+    id: 'devops',
+    title: 'DevOps y observabilidad',
+    items: [
+      { name: 'Jenkins', icon: siJenkins, aliases: ['CI/CD'] },
+      { name: 'Docker', icon: siDocker, aliases: ['Docker Compose', 'contenedores'] },
+      { name: 'GitHub Actions', icon: siGithubactions, aliases: ['CI/CD'] },
+      { name: 'DigitalOcean', icon: siDigitalocean, aliases: ['DigitalOcean App Platform'] },
+      { name: 'Grafana', icon: siGrafana, aliases: ['dashboards'] },
+      { name: 'Datadog', icon: siDatadog, aliases: ['APM'] },
+      { name: 'New Relic', icon: siNewrelic, aliases: ['NewRelic', 'APM'] },
+    ],
+    evidence:
+      'Trabajo: Jenkins, Docker, Grafana, Datadog y New Relic. Proyectos: Docker, GitHub Actions, GitHub Pages y DigitalOcean App Platform.',
+  },
+  {
+    id: 'equipo',
+    title: 'Equipo y alertas',
+    items: [
+      { name: 'Git', icon: siGit, aliases: ['control de versiones'] },
+      { name: 'GitHub', icon: siGithub, aliases: [] },
+      { name: 'Jira', icon: siJira, aliases: ['Jira Software'] },
+      { name: 'JSM (Opsgenie)', icon: siOpsgenie, aliases: ['Jira Service Management', 'Opsgenie'] },
+    ],
+    evidence:
+      'Trabajo y proyectos: Git y GitHub. Trabajo: tareas en Jira, y alertas por JSM (ex Opsgenie), correo y Slack, conectadas a un backoffice de monitores.',
+  },
+]
+
+// Lo que no es una herramienta con logo: prácticas, con el lugar donde las apliqué.
+export const practices = [
+  { name: 'Machine learning y estadística', where: 'Trabajo: monitoreo estadístico de fraude con modelos de ML, análisis combinatorios con estadística fija y con otros enfoques estadísticos, como la distribución normal, y agrupamiento de alertas.' },
+  { name: 'Concurrencia y transacciones', where: 'Trabajo y facultad: aplicaciones y estructuras de datos concurrentes y transaccionales. LR Motors v2: bloqueo pesimista y optimista para alquileres simultáneos.' },
+  { name: 'Patrones de diseño', where: 'Facultad: MVC, DAOs y Factory Method, entre otros, en el obligatorio de Programación 4.' },
+  { name: 'IA aplicada', where: 'Trabajo: predicción de fraude con agentes de IA. En todo lo demás, asistentes de IA como pair programmer y documentación pensada para agentes.' },
 ]
 
 export const learningNow =

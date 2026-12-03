@@ -1,5 +1,6 @@
 import { profile } from '../data/profile'
 import { useMode } from '../context/mode'
+import ThemeToggle from './ThemeToggle'
 
 const NAV = [
   { href: '#metodo', label: 'Cómo aprendo' },
@@ -23,16 +24,19 @@ export default function Header() {
           </a>
         ))}
       </nav>
-      <div className="mode" role="group" aria-label="Nivel de detalle">
-        <span className="mode-label">Lectura</span>
-        <div className="seg">
-          <button type="button" aria-pressed={!detail} onClick={() => setDetail(false)}>
-            Rápida
-          </button>
-          <button type="button" aria-pressed={detail} onClick={() => setDetail(true)}>
-            Técnica
-          </button>
+      <div className="top-tools">
+        <div className="mode" role="group" aria-label="Nivel de detalle">
+          <span className="mode-label">Lectura</span>
+          <div className="seg">
+            <button type="button" aria-pressed={!detail} onClick={() => setDetail(false)}>
+              Rápida
+            </button>
+            <button type="button" aria-pressed={detail} onClick={() => setDetail(true)}>
+              Técnica
+            </button>
+          </div>
         </div>
+        <ThemeToggle />
       </div>
     </header>
   )
