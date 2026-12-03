@@ -12,6 +12,12 @@ export default function Hero({ onFilter }) {
             {profile.role}
             <br />
             {profile.location}
+            {profile.links.email && (
+              <>
+                <br />
+                <a href={`mailto:${profile.links.email}`}>{profile.links.email}</a>
+              </>
+            )}
           </p>
         }
       >

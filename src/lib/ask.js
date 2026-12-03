@@ -17,9 +17,10 @@ const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 const contactLine = () => {
   const { github, linkedin, email } = profile.links
-  const parts = [`GitHub: ${github.replace('https://', '')}`]
-  if (linkedin) parts.push(`LinkedIn: ${linkedin.replace('https://', '').replace('www.', '')}`)
+  const parts = []
   if (email) parts.push(`correo: ${email}`)
+  parts.push(`GitHub: ${github.replace('https://', '')}`)
+  if (linkedin) parts.push(`LinkedIn: ${linkedin.replace('https://', '').replace('www.', '')}`)
   return parts.join('. ')
 }
 

@@ -282,6 +282,7 @@ p { margin: 0 0 1em; }
 .repo { font-size: 15.5px; white-space: nowrap; }
 .repo.is-private { color: var(--graphite); font-style: italic; }
 a.repo { color: var(--rule); font-weight: 500; }
+.margin-meta a { overflow-wrap: anywhere; }
 .repo-links { display: inline-flex; flex-wrap: wrap; gap: 6px 18px; }
 .archive dd a { color: var(--rule); font-weight: 500; white-space: nowrap; }
 

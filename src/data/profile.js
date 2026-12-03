@@ -19,7 +19,7 @@ export const profile = {
   links: {
     github: 'https://github.com/Benjamin-Chain',
     linkedin: '', // ej.: 'https://www.linkedin.com/in/tu-usuario'
-    email: '', // ej.: 'tu.nombre@gmail.com' (mejor uno personal que el corporativo)
+    email: 'benjaminchain2@gmail.com',
   },
   updated: 'noviembre de 2026',
 }

@@ -29,6 +29,13 @@ export default function Contact() {
           Si buscás a alguien que aprenda rápido, verifique lo que hace y lo deje por escrito, escribime.
         </p>
         <ul className="contact-links">
+          {email && (
+            <li>
+              <span className="contact-k">Correo</span>
+              <a href={`mailto:${email}`}>{email}</a>
+              <CopyEmail email={email} />
+            </li>
+          )}
           <li>
             <span className="contact-k">GitHub</span>
             <a href={github} target="_blank" rel="noreferrer">
@@ -41,13 +48,6 @@ export default function Contact() {
               <a href={linkedin} target="_blank" rel="noreferrer">
                 {linkedin.replace('https://', '').replace('www.', '')}
               </a>
-            </li>
-          )}
-          {email && (
-            <li>
-              <span className="contact-k">Correo</span>
-              <a href={`mailto:${email}`}>{email}</a>
-              <CopyEmail email={email} />
             </li>
           )}
         </ul>
