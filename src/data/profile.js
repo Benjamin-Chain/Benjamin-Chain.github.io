@@ -19,7 +19,6 @@ import {
   siNewrelic,
   siNodedotjs,
   siOpenjdk,
-  siOpsgenie,
   siPython,
   siReact,
   siSpringboot,
@@ -44,7 +43,7 @@ export const profile = {
   // Cada elemento es una línea del título principal.
   headline: ['Aprendo conversando con la IA.', 'Decido y verifico yo.'],
   intro:
-    'Hace dos años y medio que desarrollo sistemas de monitoreo de fraude en una corporación, con Java y Spring Boot, Node.js, React y Python. En paralelo soy estudiante avanzado de Ingeniería en Informática, en tercer año, y construyo proyectos para gente real. La IA atraviesa todo eso: es la herramienta con la que más rápido aprendo.',
+    'Hace dos años y medio que desarrollo en una corporación sistemas de monitoreo que detectan anomalías y fraude, con Java y Spring Boot, Node.js, React y Python. En paralelo soy estudiante avanzado de Ingeniería en Informática, en tercer año, y construyo proyectos para gente real. La IA atraviesa todo eso: es la herramienta con la que más rápido aprendo.',
   links: {
     github: 'https://github.com/Benjamin-Chain',
     linkedin: '', // ej.: 'https://www.linkedin.com/in/tu-usuario'
@@ -88,39 +87,35 @@ export const experience = [
     subtitle: 'En una corporación',
     period: 'Desde 2024', // BORRADOR: poné el mes y año exactos
     duration: 'Dos años y medio',
-    area: 'Monitoreo y predicción de fraude interno',
-    // Los puntos se agrupan por tema; cada grupo se muestra con su subtítulo.
+    area: 'Monitoreo y detección de anomalías',
+    // Descripción general a propósito: nada de sistemas internos ni del flujo de alertas de la empresa.
     groups: [
       {
-        title: 'Detección de fraude',
+        title: 'Detección',
         points: [
-          'Monitoreo estadístico de fraude interno basado en modelos de machine learning.',
-          'Distintos tipos de análisis combinatorios: algunos con estadística fija y otros con otras técnicas estadísticas, como la distribución normal.',
-          'Agrupamiento de alertas.',
-          'Predicción de fraude basada en agentes de IA, en conjunto con un equipo de analistas de fraude.',
+          'Monitores que detectan desvíos en series de tiempo, con reglas fijas y con métodos estadísticos.',
+          'Machine learning e IA aplicados a la detección de anomalías y fraude.',
+          'Agrupamiento de alertas, para revisar incidentes y no puntos sueltos.',
         ],
       },
       {
         title: 'Aplicaciones y datos',
         points: [
-          'Aplicaciones de notificación a través de JSM (ex OpsGenie), correo y Slack.',
-          'Backoffice conectado con todo lo anterior para gestionar y monitorear los monitores.',
+          'Aplicaciones para gestionar los monitores y avisar de las alertas.',
           'Concurrencia y transaccionalidad en aplicaciones y estructuras de datos.',
-          'Almacenamiento interno de entidades con bases de datos SQL y NoSQL.',
-          'BigQuery para vistas y datos usados en el monitoreo, con experiencia en servicios de Google Cloud.',
+          'Bases SQL y NoSQL, y BigQuery en Google Cloud.',
         ],
       },
       {
         title: 'Herramientas',
         points: [
-          'DevOps con Jenkins y Docker, y análisis de métricas internas con Grafana, Datadog y New Relic.',
-          'Control de versiones con Git y GitHub, y gestión de tareas con Jira.',
-          'Manejo del lab con Python.',
+          'DevOps con Jenkins y Docker, y observabilidad con Grafana, Datadog y New Relic.',
+          'Git, GitHub y Jira, y análisis de datos con Python.',
         ],
       },
     ],
-    tags: ['Java', 'Spring Boot', 'ORMs', 'SQL', 'NoSQL', 'BigQuery', 'Node.js', 'React', 'Python', 'Machine learning', 'Agentes de IA', 'Jenkins', 'Docker', 'Grafana', 'Datadog', 'New Relic', 'Git', 'GitHub', 'Jira', 'JSM', 'Slack'],
-    note: 'Acá la IA no es solo una herramienta para aprender: también es parte del producto. La predicción de fraude combina agentes de IA con un equipo de analistas.',
+    tags: ['Java', 'Spring Boot', 'ORMs', 'SQL', 'NoSQL', 'BigQuery', 'Node.js', 'React', 'Python', 'Machine learning', 'Jenkins', 'Docker', 'Grafana', 'Datadog', 'New Relic', 'Git', 'GitHub', 'Jira'],
+    note: 'Umbral, en Proyectos, es una réplica mínima de este tipo de plataforma, con datos simulados: se puede probar en vivo.',
   },
   {
     id: 'ude',
@@ -141,6 +136,29 @@ export const experience = [
 
 // Proyectos destacados. `ai` = la nota que aparece en el margen (BORRADOR: contá cómo te ayudó de verdad).
 export const projects = [
+  {
+    id: 'umbral',
+    name: 'Umbral',
+    kind: 'Proyecto propio',
+    context: 'Réplica mínima de una plataforma de monitoreo',
+    year: '',
+    sketch: 'threshold',
+    repo: { url: 'https://github.com/Benjamin-Chain/umbral', public: true },
+    demo: 'https://benjamin-chain.github.io/umbral/',
+    problem:
+      'Una versión mínima, con datos simulados, del tipo de plataforma con la que trabajo: monitores que vigilan métricas diarias, detectan desvíos en series de tiempo y generan alertas que el equipo tipifica.',
+    learned:
+      'Medir un detector y no solo construirlo: con desvíos plantados en los datos se ve cuánto detecta y cuántas falsas alarmas da cada ajuste.',
+    how: [
+      'Dos métodos: umbral fijo, y media móvil más o menos k desvíos estándar, sin que un pico contamine la línea base.',
+      'Los días seguidos fuera de rango se agrupan en una sola alerta, que se tipifica como confirmada o falsa alarma.',
+      'Ajuste en vivo: al mover el umbral se recalculan las alertas, la precisión y el recall.',
+      'Gráficos en SVG hechos a mano y pruebas de la lógica con Vitest; cada PR pasa por CI y por la revisión de CodeRabbit.',
+    ],
+    tags: ['React', 'Vite', 'Vitest', 'Estadística'],
+    // BORRADOR: ajustalo a cómo lo viviste.
+    ai: 'Lo armé conversando con la IA a partir de cómo funciona una plataforma de monitoreo, sin copiar nada de la del trabajo. Las pruebas comprueban que cada monitor detecte los desvíos plantados.',
+  },
   {
     id: 'inscripulso',
     name: 'Inscripulso',
@@ -306,7 +324,7 @@ export const stackGroups = [
       { name: 'Google Cloud', icon: siGooglecloud, aliases: ['GCP', 'Google Cloud Platform'] },
     ],
     evidence:
-      'Trabajo: SQL y NoSQL para el almacenamiento interno de entidades, y BigQuery para vistas y datos del monitoreo. MongoDB Atlas en Inscripulso y MySQL en LR Motors.',
+      'Trabajo: SQL, NoSQL y BigQuery en Google Cloud. MongoDB Atlas en Inscripulso y MySQL en LR Motors.',
   },
   {
     id: 'devops',
@@ -325,24 +343,23 @@ export const stackGroups = [
   },
   {
     id: 'equipo',
-    title: 'Equipo y alertas',
+    title: 'Equipo',
     items: [
       { name: 'Git', icon: siGit, aliases: ['control de versiones'] },
       { name: 'GitHub', icon: siGithub, aliases: [] },
       { name: 'Jira', icon: siJira, aliases: ['Jira Software'] },
-      { name: 'JSM (Opsgenie)', icon: siOpsgenie, aliases: ['Jira Service Management', 'Opsgenie'] },
     ],
     evidence:
-      'Trabajo y proyectos: Git y GitHub. Trabajo: tareas en Jira, y alertas por JSM (ex Opsgenie), correo y Slack, conectadas a un backoffice de monitores.',
+      'Trabajo y proyectos: Git y GitHub, con revisión automática de cada PR en los proyectos. Trabajo: tareas en Jira.',
   },
 ]
 
 // Lo que no es una herramienta con logo: prácticas, con el lugar donde las apliqué.
 export const practices = [
-  { name: 'Machine learning y estadística', where: 'Trabajo: monitoreo estadístico de fraude con modelos de ML, análisis combinatorios con estadística fija y con otros enfoques estadísticos, como la distribución normal, y agrupamiento de alertas.' },
+  { name: 'Machine learning y estadística', where: 'Trabajo: detección de anomalías con métodos estadísticos y modelos de machine learning. Umbral: umbral fijo y desvío estándar, medidos con precisión y recall.' },
   { name: 'Concurrencia y transacciones', where: 'Trabajo y facultad: aplicaciones y estructuras de datos concurrentes y transaccionales. LR Motors v2: bloqueo pesimista y optimista para alquileres simultáneos.' },
   { name: 'Patrones de diseño', where: 'Facultad: MVC, DAOs y Factory Method, entre otros, en el obligatorio de Programación 4.' },
-  { name: 'IA aplicada', where: 'Trabajo: predicción de fraude con agentes de IA. En todo lo demás, asistentes de IA como pair programmer y documentación pensada para agentes.' },
+  { name: 'IA aplicada', where: 'Trabajo: IA aplicada a la detección. En todo lo demás, asistentes de IA como pair programmer y documentación pensada para agentes.' },
 ]
 
 export const learningNow =
