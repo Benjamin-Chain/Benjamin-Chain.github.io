@@ -32,7 +32,7 @@ const intents = [
     weight: 2,
     keys: ['ia', 'inteligencia', 'artificial', 'aprend', 'claude', 'chatgpt', 'gpt', 'copilot', 'llm', 'prompt', 'agente', 'metodo'],
     answer: () =>
-      'La IA es su principal herramienta de aprendizaje. Trabaja en un ciclo corto: pregunta para entender el problema, prototipa rápido, verifica todo lo que la IA propone y deja el resultado por escrito. Delegar el código repetitivo le deja tiempo para lo que no delega: entender y decidir. En el trabajo, además, la IA es parte del producto: predicción de fraude con agentes de IA.',
+      'La IA es su principal herramienta de aprendizaje. Trabaja en un ciclo corto: pregunta para entender el problema, prototipa rápido, verifica todo lo que la IA propone y deja el resultado por escrito. Delegar el código repetitivo le deja tiempo para lo que no delega: entender y decidir. En el trabajo, además, la IA se aplica a la detección de anomalías.',
     actions: [{ label: 'Ver cómo aprende', href: '#metodo' }],
   },
   {
