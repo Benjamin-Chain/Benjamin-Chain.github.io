@@ -53,6 +53,15 @@ export default function Sketch({ kind }) {
           <path d="M46 28l4 4-4 4" className="sk-accent" />
         </svg>
       )
+    case 'threshold':
+      return (
+        <svg {...common}>
+          <path d="M8 10v44h48" />
+          <path d="M12 22h42" strokeDasharray="3 3" />
+          <path d="M12 44l7-5 6 3 6-9 5 4 5-19 5 16 6-4" />
+          <circle cx="41" cy="18" r="3" className="sk-accent" />
+        </svg>
+      )
     default:
       return null
   }

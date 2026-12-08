@@ -32,7 +32,7 @@ const intents = [
     weight: 2,
     keys: ['ia', 'inteligencia', 'artificial', 'aprend', 'claude', 'chatgpt', 'gpt', 'copilot', 'llm', 'prompt', 'agente', 'metodo'],
     answer: () =>
-      'La IA es su principal herramienta de aprendizaje. Trabaja en un ciclo corto: pregunta para entender el problema, prototipa rápido, verifica todo lo que la IA propone y deja el resultado por escrito. Delegar el código repetitivo le deja tiempo para lo que no delega: entender y decidir. En el trabajo, además, la IA es parte del producto: predicción de fraude con agentes de IA.',
+      'La IA es su principal herramienta de aprendizaje. Trabaja en un ciclo corto: pregunta para entender el problema, prototipa rápido, verifica todo lo que la IA propone y deja el resultado por escrito. Delegar el código repetitivo le deja tiempo para lo que no delega: entender y decidir. En el trabajo, además, la IA se aplica a la detección de anomalías.',
     actions: [{ label: 'Ver cómo aprende', href: '#metodo' }],
   },
   {
@@ -95,7 +95,7 @@ const intents = [
     weight: 2,
     keys: ['demo', 'probar', 'en vivo', 'codigo', 'repositorio', 'repo'],
     answer: () =>
-      'Hay demos en vivo de Inscripulso, Pases de verano y TiempoTruco, con datos ficticios, y el código de esos proyectos, del torneo de póker y de LR Motors está público en GitHub. Los enlaces están en cada proyecto.',
+      'Hay demos en vivo de Umbral, Inscripulso, Pases de verano y TiempoTruco, con datos ficticios, y el código de esos proyectos, del torneo de póker y de LR Motors está público en GitHub. Los enlaces están en cada proyecto.',
     actions: [{ label: 'Ver proyectos', href: '#proyectos' }],
   },
   {
@@ -111,15 +111,15 @@ const intents = [
     weight: 2,
     keys: ['stack', 'sql', 'nosql', 'bigquery', 'google', 'gcp', 'cloud', 'jenkins', 'docker', 'git', 'jira', 'grafana', 'datadog', 'new relic', 'newrelic', 'relic', 'devops', 'metrica', 'observabilidad', 'tecnolog', 'lenguaj', 'herramient', 'java', 'spring', 'react', 'frontend', 'orm', 'sabe'],
     answer: () =>
-      'En el trabajo: Java con Spring Boot y ORMs, SQL, NoSQL y BigQuery, Node.js, React y Python, modelos de machine learning y agentes de IA, Jenkins, Docker, Grafana, Datadog y New Relic, Git, GitHub y Jira, y notificaciones por JSM, correo y Slack. En la facultad y en proyectos propios: patrones como MVC, DAO y Factory Method, Express, MongoDB, Vite, Vosk y C++. Ahora está aprendiendo PostgreSQL gestionado.',
+      'En el trabajo: Java con Spring Boot y ORMs, SQL, NoSQL y BigQuery, Node.js, React y Python, machine learning, Jenkins, Docker, Grafana, Datadog y New Relic, Git, GitHub y Jira. En la facultad y en proyectos propios: patrones como MVC, DAO y Factory Method, Express, MongoDB, Vite, Vitest, Vosk y C++. Ahora está aprendiendo PostgreSQL gestionado.',
     actions: [{ label: 'Ver stack con evidencia', href: '#stack' }],
   },
   {
     id: 'trabajo',
     weight: 2,
-    keys: ['trabajo', 'trabaja', 'empresa', 'corpo', 'laboral', 'rol', 'puesto', 'experiencia', 'fraude', 'alerta', 'monitor', 'ml', 'machine', 'modelo', 'estadistic', 'notificacion', 'slack', 'jsm', 'opsgenie', 'backoffice', 'lab'],
+    keys: ['trabajo', 'trabaja', 'empresa', 'corpo', 'laboral', 'rol', 'puesto', 'experiencia', 'fraude', 'anomal', 'desvio', 'alerta', 'monitor', 'ml', 'machine', 'modelo', 'estadistic', 'umbral'],
     answer: () =>
-      'Trabaja hace dos años y medio en una corporación, en monitoreo y predicción de fraude interno: modelos de machine learning, análisis combinatorios con estadística fija y con otras técnicas como la distribución normal, agrupamiento de alertas y agentes de IA junto a un equipo de analistas. Además: notificaciones por JSM, correo y Slack, un backoffice de monitores, concurrencia y transaccionalidad, SQL, NoSQL y BigQuery, Jenkins, Docker, Grafana, Datadog y New Relic, Git, GitHub y Jira, y el lab en Python.',
+      'Trabaja hace dos años y medio en una corporación, en sistemas de monitoreo que detectan anomalías y fraude en series de tiempo: reglas fijas, métodos estadísticos y machine learning, con agrupamiento de alertas. Además: concurrencia y transaccionalidad, SQL, NoSQL y BigQuery, Jenkins, Docker, Grafana, Datadog y New Relic. Umbral, en sus proyectos, es una réplica mínima de ese tipo de plataforma, con datos simulados.',
     actions: [{ label: 'Ver experiencia', href: '#experiencia' }],
   },
   {
@@ -127,7 +127,7 @@ const intents = [
     weight: 1,
     keys: ['proyecto', 'portfolio', 'mostrame', 'hizo', 'hecho', 'trabajos', 'ejemplo'],
     answer: () =>
-      'Tiene proyectos para clientes reales (Inscripulso y el registro de pases de verano de IMPULSO), uno personal (Mirai, un asistente de voz) y varios de la facultad, como TiempoTruco y un torneo de póker en C++. Inscripulso, Pases de verano y TiempoTruco tienen demo en vivo, y el código está en GitHub.',
+      'Tiene proyectos para clientes reales (Inscripulso y el registro de pases de verano de IMPULSO), uno personal (Mirai, un asistente de voz) y varios de la facultad, como TiempoTruco y un torneo de póker en C++. Además, Umbral: una réplica mínima de una plataforma de monitoreo, como la del trabajo. Umbral, Inscripulso, Pases de verano y TiempoTruco tienen demo en vivo, y el código está en GitHub.',
     actions: [{ label: 'Ver proyectos', href: '#proyectos' }],
   },
   {
@@ -135,7 +135,7 @@ const intents = [
     weight: 1,
     keys: ['quien', 'sos', 'presenta', 'benja', 'benjamin', 'resumen', 'perfil', 'hola'],
     answer: () =>
-      `${profile.name} es desarrollador de software en una corporación desde hace dos años y medio, en sistemas de monitoreo de fraude, y es estudiante avanzado de Ingeniería en Informática en la UDE, en tercer año. Trabaja con Java y Spring Boot, Node.js, React y Python. Aprende conversando con la IA para entender rápido, y después verifica por su cuenta.`,
+      `${profile.name} es desarrollador de software en una corporación desde hace dos años y medio, en sistemas de monitoreo que detectan anomalías y fraude, y es estudiante avanzado de Ingeniería en Informática en la UDE, en tercer año. Trabaja con Java y Spring Boot, Node.js, React y Python. Aprende conversando con la IA para entender rápido, y después verifica por su cuenta.`,
     actions: [{ label: 'Ver experiencia', href: '#experiencia' }],
   },
 ]
